@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CPM1 HUB – Scripts, Car Color Codes and Tutorials for Car Parking Multiplayer 1</title>
+<meta name="description" content="CPM1 HUB is a fan-made community site for Car Parking Multiplayer 1: script downloads, car color codes with HEX and RGB values, update notes and video tutorials.">
+<meta name="theme-color" content="#0d0d0f">
+<meta property="og:title" content="CPM1 HUB – Car Parking Multiplayer 1 community">
+<meta property="og:description" content="Scripts, car color codes, updates and tutorials for CPM1 players.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="logo" href="#home"><img src="assets/favicon.svg" alt="" width="28" height="28"><span>CPM1 <b>HUB</b></span></a>
+  <button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#scripts">Scripts</a><a href="#colors">Color codes</a><a href="#updates">Updates</a><a href="#tutorials">Tutorials</a><a href="#community">Community</a>
+  </nav>
+</header>
+
+<main id="main">
+<section id="home" class="hero">
+  <div class="wrap">
+    <div class="plate" aria-hidden="true"><span>CPM1</span><span class="r">HUB</span></div>
+    <h1>Everything CPM1 players look for, in one garage</h1>
+    <p class="lead">Download scripts, copy exact car color codes, follow game updates and learn from video tutorials. Free, with no sign-up.</p>
+    <div class="actions"><a class="btn" href="#scripts">Get scripts</a><a class="btn ghost" href="#colors">Browse color codes</a><a class="btn ghost" href="#tutorials">Watch tutorials</a></div>
+  </div>
+</section>
+
+<section class="wrap block" aria-labelledby="h-feat">
+  <h2 id="h-feat">Featured</h2><div class="grid" id="featured"></div>
+  <h2 class="sub">Latest news</h2><div class="grid" id="latest"></div>
+</section>
+
+<section id="scripts" class="wrap block" aria-labelledby="h-scripts">
+  <h2 id="h-scripts">Scripts and downloads</h2>
+  <p class="intro">Each card links to a real file. Check a script before you run it, and only use files from sources you trust.</p>
+  <div class="tools"><input id="scriptSearch" type="search" placeholder="Search scripts" aria-label="Search scripts"><div id="scriptChips" class="chips"></div></div>
+  <div class="grid" id="scriptGrid"></div>
+</section>
+
+<section id="colors" class="wrap block" aria-labelledby="h-colors">
+  <h2 id="h-colors">Car color codes</h2>
+  <p class="intro">Tap a code to copy it. Values are approximate matches to each brand's well-known paint names.</p>
+  <div class="tools"><input id="colorSearch" type="search" placeholder="Search by color name or code" aria-label="Search colors"><div id="brandChips" class="chips"></div></div>
+  <div id="colorGrid"></div>
+</section>
+
+<section id="updates" class="wrap block" aria-labelledby="h-up">
+  <h2 id="h-up">Latest updates</h2><ul class="timeline" id="updateList"></ul>
+</section>
+
+<section id="tutorials" class="wrap block" aria-labelledby="h-tut">
+  <h2 id="h-tut">Tutorials</h2>
+  <div class="tools"><input id="tutSearch" type="search" placeholder="Search tutorials" aria-label="Search tutorials"></div>
+  <div class="grid" id="tutGrid"></div>
+</section>
+
+<section id="community" class="wrap block" aria-labelledby="h-com">
+  <h2 id="h-com">Community</h2>
+  <div class="grid social">
+    <a class="card" data-link="discord"><h3>Discord</h3><p>Chat, share builds and ask for help.</p></a>
+    <a class="card" data-link="youtube"><h3>YouTube</h3><p>Tutorials and showcases.</p></a>
+    <a class="card" data-link="instagram"><h3>Instagram</h3><p>Screenshots and clips.</p></a>
+    <a class="card" data-link="tiktok"><h3>TikTok</h3><p>Short videos from the community.</p></a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><strong>About CPM1 HUB</strong><p>A fan-made resource for Car Parking Multiplayer 1 players, run by the community.</p></div>
+    <div><strong>Contact</strong><p><a id="mail" href="#"></a></p></div>
+    <div><strong>Follow</strong><p><a data-link="discord">Discord</a> · <a data-link="youtube">YouTube</a> · <a data-link="instagram">Instagram</a> · <a data-link="tiktok">TikTok</a></p></div>
+  </div>
+  <p class="wrap legal">© <span id="year"></span> CPM1 HUB. Fan-made site, not affiliated with, endorsed by or sponsored by Olzhass Games. Car Parking Multiplayer and related names are trademarks of their owners. Car brand names are used only to describe colors.</p>
+</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
